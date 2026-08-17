@@ -1,0 +1,101 @@
+breach_id,organization,year,industry,source,records_affected,state,breach_type
+DEMO-0001,Industrial Organization 1,2018,Manufacturing,Insider,12707,IL,Insider
+DEMO-0002,Public Organization 2,2018,Government,Ransomware,2991,CA,Ransomware
+DEMO-0003,Industrial Organization 3,2023,Manufacturing,Misconfiguration,5900,OH,Misconfiguration
+DEMO-0004,Retail Organization 4,2024,Retail,Lost/Stolen Device,15236,FL,Lost/Stolen Device
+DEMO-0005,Public Organization 5,2024,Government,Phishing,17556,GA,Phishing
+DEMO-0006,Financial Organization 6,2021,Finance,Hacking/Intrusion,6899,WA,Hacking/Intrusion
+DEMO-0007,Industrial Organization 7,2024,Manufacturing,Ransomware,4987,PA,Ransomware
+DEMO-0008,University Organization 8,2023,Education,Hacking/Intrusion,7711,NC,Hacking/Intrusion
+DEMO-0009,Industrial Organization 9,2023,Manufacturing,Misconfiguration,10217,TX,Misconfiguration
+DEMO-0010,Health Organization 10,2021,Healthcare,Lost/Stolen Device,18462,TX,Lost/Stolen Device
+DEMO-0011,Public Organization 11,2025,Government,Phishing,6590,NC,Phishing
+DEMO-0012,University Organization 12,2025,Education,Hacking/Intrusion,27832,IL,Hacking/Intrusion
+DEMO-0013,Financial Organization 13,2021,Finance,Insider,7892,IL,Insider
+DEMO-0014,Public Organization 14,2022,Government,Third-Party Vendor,18935,IL,Third-Party Vendor
+DEMO-0015,Industrial Organization 15,2024,Manufacturing,Lost/Stolen Device,6742,GA,Lost/Stolen Device
+DEMO-0016,University Organization 16,2025,Education,Ransomware,11255,PA,Ransomware
+DEMO-0017,Financial Organization 17,2024,Finance,Misconfiguration,480680,OH,Misconfiguration
+DEMO-0018,Retail Organization 18,2023,Retail,Insider,5084,WA,Insider
+DEMO-0019,Tech Organization 19,2021,Technology,Lost/Stolen Device,11391,NY,Lost/Stolen Device
+DEMO-0020,Retail Organization 20,2018,Retail,Insider,18433,GA,Insider
+DEMO-0021,Health Organization 21,2022,Healthcare,Misconfiguration,14120,WA,Misconfiguration
+DEMO-0022,Health Organization 22,2022,Healthcare,Lost/Stolen Device,26529,PA,Lost/Stolen Device
+DEMO-0023,University Organization 23,2018,Education,Lost/Stolen Device,21225,NY,Lost/Stolen Device
+DEMO-0024,Services Organization 24,2021,Professional Services,Misconfiguration,1609,GA,Misconfiguration
+DEMO-0025,Industrial Organization 25,2018,Manufacturing,Ransomware,6918,IL,Ransomware
+DEMO-0026,Financial Organization 26,2023,Finance,Lost/Stolen Device,21092,NC,Lost/Stolen Device
+DEMO-0027,Retail Organization 27,2023,Retail,Phishing,11052,FL,Phishing
+DEMO-0028,University Organization 28,2019,Education,Hacking/Intrusion,6144,OH,Hacking/Intrusion
+DEMO-0029,Public Organization 29,2023,Government,Lost/Stolen Device,6879,NC,Lost/Stolen Device
+DEMO-0030,Services Organization 30,2022,Professional Services,Ransomware,7814,IL,Ransomware
+DEMO-0031,Financial Organization 31,2021,Finance,Phishing,11787,PA,Phishing
+DEMO-0032,Tech Organization 32,2023,Technology,Phishing,3528,FL,Phishing
+DEMO-0033,University Organization 33,2018,Education,Third-Party Vendor,13423,IL,Third-Party Vendor
+DEMO-0034,Retail Organization 34,2023,Retail,Ransomware,25665,NY,Ransomware
+DEMO-0035,University Organization 35,2024,Education,Misconfiguration,3538,OH,Misconfiguration
+DEMO-0036,Health Organization 36,2020,Healthcare,Hacking/Intrusion,8549,TX,Hacking/Intrusion
+DEMO-0037,Public Organization 37,2021,Government,Ransomware,16984,GA,Ransomware
+DEMO-0038,Tech Organization 38,2022,Technology,Ransomware,3532,CA,Ransomware
+DEMO-0039,Retail Organization 39,2024,Retail,Misconfiguration,8833,FL,Misconfiguration
+DEMO-0040,Financial Organization 40,2023,Finance,Insider,14168,PA,Insider
+DEMO-0041,Industrial Organization 41,2018,Manufacturing,Phishing,7476,TX,Phishing
+DEMO-0042,Financial Organization 42,2021,Finance,Phishing,25719,PA,Phishing
+DEMO-0043,Financial Organization 43,2018,Finance,Insider,9493,NY,Insider
+DEMO-0044,Services Organization 44,2025,Professional Services,Insider,1262,PA,Insider
+DEMO-0045,University Organization 45,2022,Education,Hacking/Intrusion,2067,IL,Hacking/Intrusion
+DEMO-0046,Retail Organization 46,2021,Retail,Misconfiguration,16184,NY,Misconfiguration
+DEMO-0047,Public Organization 47,2021,Government,Lost/Stolen Device,16648,TX,Lost/Stolen Device
+DEMO-0048,Tech Organization 48,2022,Technology,Lost/Stolen Device,19604,NC,Lost/Stolen Device
+DEMO-0049,Tech Organization 49,2020,Technology,Lost/Stolen Device,8133,NY,Lost/Stolen Device
+DEMO-0050,University Organization 50,2018,Education,Misconfiguration,10530,WA,Misconfiguration
+DEMO-0051,University Organization 51,2019,Education,Lost/Stolen Device,1686,PA,Lost/Stolen Device
+DEMO-0052,Health Organization 52,2023,Healthcare,Ransomware,15888,OH,Ransomware
+DEMO-0053,Services Organization 53,2023,Professional Services,Misconfiguration,587752,NC,Misconfiguration
+DEMO-0054,Financial Organization 54,2025,Finance,Ransomware,8715,CA,Ransomware
+DEMO-0055,University Organization 55,2022,Education,Phishing,20815,GA,Phishing
+DEMO-0056,University Organization 56,2025,Education,Ransomware,13225,NC,Ransomware
+DEMO-0057,Tech Organization 57,2022,Technology,Third-Party Vendor,7793,NY,Third-Party Vendor
+DEMO-0058,Financial Organization 58,2019,Finance,Lost/Stolen Device,5284,CA,Lost/Stolen Device
+DEMO-0059,Services Organization 59,2025,Professional Services,Ransomware,24252,GA,Ransomware
+DEMO-0060,Services Organization 60,2024,Professional Services,Ransomware,6654,GA,Ransomware
+DEMO-0061,University Organization 61,2021,Education,Hacking/Intrusion,5967,OH,Hacking/Intrusion
+DEMO-0062,University Organization 62,2021,Education,Third-Party Vendor,41803,CA,Third-Party Vendor
+DEMO-0063,University Organization 63,2021,Education,Hacking/Intrusion,2291,NC,Hacking/Intrusion
+DEMO-0064,Health Organization 64,2018,Healthcare,Hacking/Intrusion,10028,GA,Hacking/Intrusion
+DEMO-0065,Financial Organization 65,2023,Finance,Phishing,5949,WA,Phishing
+DEMO-0066,University Organization 66,2020,Education,Third-Party Vendor,6065,OH,Third-Party Vendor
+DEMO-0067,Tech Organization 67,2021,Technology,Lost/Stolen Device,21023,TX,Lost/Stolen Device
+DEMO-0068,Financial Organization 68,2019,Finance,Ransomware,34271,TX,Ransomware
+DEMO-0069,Health Organization 69,2025,Healthcare,Phishing,5163,WA,Phishing
+DEMO-0070,Tech Organization 70,2024,Technology,Phishing,10739,TX,Phishing
+DEMO-0071,Public Organization 71,2018,Government,Hacking/Intrusion,11342,OH,Hacking/Intrusion
+DEMO-0072,Health Organization 72,2021,Healthcare,Lost/Stolen Device,7394,NC,Lost/Stolen Device
+DEMO-0073,University Organization 73,2025,Education,Hacking/Intrusion,15414,IL,Hacking/Intrusion
+DEMO-0074,Services Organization 74,2020,Professional Services,Lost/Stolen Device,2493,NY,Lost/Stolen Device
+DEMO-0075,Health Organization 75,2021,Healthcare,Insider,14317,WA,Insider
+DEMO-0076,Health Organization 76,2024,Healthcare,Misconfiguration,15076,TX,Misconfiguration
+DEMO-0077,Services Organization 77,2018,Professional Services,Ransomware,2130,WA,Ransomware
+DEMO-0078,Industrial Organization 78,2023,Manufacturing,Lost/Stolen Device,3323,IL,Lost/Stolen Device
+DEMO-0079,Health Organization 79,2024,Healthcare,Insider,5788,TX,Insider
+DEMO-0080,Industrial Organization 80,2020,Manufacturing,Lost/Stolen Device,5099,NY,Lost/Stolen Device
+DEMO-0081,Tech Organization 81,2024,Technology,Third-Party Vendor,136878,GA,Third-Party Vendor
+DEMO-0082,Retail Organization 82,2020,Retail,Hacking/Intrusion,21536,FL,Hacking/Intrusion
+DEMO-0083,Public Organization 83,2018,Government,Third-Party Vendor,2536,GA,Third-Party Vendor
+DEMO-0084,Financial Organization 84,2022,Finance,Ransomware,6010,NY,Ransomware
+DEMO-0085,Industrial Organization 85,2024,Manufacturing,Third-Party Vendor,1859,TX,Third-Party Vendor
+DEMO-0086,Tech Organization 86,2021,Technology,Phishing,84499,TX,Phishing
+DEMO-0087,University Organization 87,2020,Education,Third-Party Vendor,19581,TX,Third-Party Vendor
+DEMO-0088,Financial Organization 88,2022,Finance,Ransomware,488095,IL,Ransomware
+DEMO-0089,Tech Organization 89,2018,Technology,Hacking/Intrusion,11492,TX,Hacking/Intrusion
+DEMO-0090,Industrial Organization 90,2019,Manufacturing,Hacking/Intrusion,9614,WA,Hacking/Intrusion
+DEMO-0091,Industrial Organization 91,2023,Manufacturing,Phishing,8529,NC,Phishing
+DEMO-0092,Public Organization 92,2022,Government,Third-Party Vendor,5345,WA,Third-Party Vendor
+DEMO-0093,Retail Organization 93,2018,Retail,Ransomware,116745,NY,Ransomware
+DEMO-0094,Public Organization 94,2019,Government,Lost/Stolen Device,16179,NY,Lost/Stolen Device
+DEMO-0095,Health Organization 95,2018,Healthcare,Phishing,15581,GA,Phishing
+DEMO-0096,Health Organization 96,2018,Healthcare,Misconfiguration,15606,IL,Misconfiguration
+DEMO-0097,Public Organization 97,2025,Government,Hacking/Intrusion,27808,GA,Hacking/Intrusion
+DEMO-0098,Financial Organization 98,2025,Finance,Third-Party Vendor,11232,WA,Third-Party Vendor
+DEMO-0099,Public Organization 99,2024,Government,Insider,8213,OH,Insider
+DEMO-0100,Industrial Organization 100,2019,Manufacturing,Lost/Stolen Device,6988,NC,Lost/Stolen Device
